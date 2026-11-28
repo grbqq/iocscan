@@ -1,0 +1,8 @@
+2026-11-28 10:01:22 GET /index.html 200 192.168.1.10
+2026-11-28 10:02:11 POST /login 401 192.168.1.11
+2026-11-28 10:03:45 CONNECT kotu-site.example.net:443 198.51.100.77
+2026-11-28 10:04:02 GET /payload.sh 200 203.0.113.45
+2026-11-28 10:05:30 mail from attacker@kotu-site.example.net
+2026-11-28 10:06:00 file hash d41d8cd98f00b204e9800998ecf8427e downloaded
+2026-11-28 10:07:00 benign request to iyi-site.example.org 192.168.1.12
+2026-11-28 10:08:00 ip 198.51.100.777 yanlis eslesmemeli

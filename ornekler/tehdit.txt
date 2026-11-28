@@ -1,0 +1,9 @@
+# Tehdit istihbaratı listesi (örnek)
+# Yorum satırları yok sayılır
+198.51.100.77
+203.0.113.45
+kotu-site.example.net
+hxxps://kotu-site[.]example[.]net/payload.sh
+d41d8cd98f00b204e9800998ecf8427e
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+attacker@kotu-site.example.net
